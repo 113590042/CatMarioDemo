@@ -1,0 +1,57 @@
+set(SRC_FILES
+    core/App.cpp
+    manager/ResourceManager.cpp
+    scene/TitleScene.cpp
+    scene/GameScene.cpp
+    core/LevelData.cpp
+    core/LevelScript.cpp
+    object/entity/Player.cpp
+    object/entity/Enemy.cpp
+    object/entity/Kuri.cpp
+    object/entity/PoisonMushroom.cpp
+    object/entity/Morarer.cpp
+    object/entity/Nyassun.cpp
+    object/block/Block.cpp
+    object/block/Spring.cpp
+    object/block/CoinItem.cpp
+    object/hazard/Hazard.cpp
+    object/hazard/FallingBlock.cpp
+    object/Entity.cpp
+    object/EntityFactory.cpp
+    manager/SoundManager.cpp
+    manager/TextManager.cpp
+    core/SurfaceImage.cpp
+    scene/DeathScene.cpp
+    scene/ClearScene.cpp
+)
+
+set(INCLUDE_FILES
+    core/App.hpp
+    manager/ResourceManager.hpp
+    scene/Scene.hpp
+    scene/TitleScene.hpp
+    scene/GameScene.hpp
+    core/LevelScript.hpp
+    object/entity/Player.hpp
+    object/entity/Enemy.hpp
+    object/entity/Kuri.hpp
+    object/entity/PoisonMushroom.hpp
+    object/entity/Morarer.hpp
+    object/entity/Nyassun.hpp
+    manager/SoundManager.hpp
+    object/block/MapBlock.hpp
+    object/block/Block.hpp
+    object/block/Spring.hpp
+    object/block/CoinItem.hpp
+    object/hazard/Hazard.hpp
+    object/hazard/FallingBlock.hpp
+    manager/TextManager.hpp
+    core/SurfaceImage.hpp
+    object/Entity.hpp
+    object/EntityFactory.hpp
+    scene/DeathScene.hpp
+    scene/ClearScene.hpp
+)
+
+set(TEST_FILES
+)

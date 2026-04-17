@@ -1,0 +1,102 @@
+#ifndef TEXT_MANAGER_HPP
+#define TEXT_MANAGER_HPP
+
+#include <string>
+#include <unordered_map>
+
+enum class TextId {
+    // System & UI
+    SYS_GAME_CLEAR,
+    SYS_THANKS_PLAYING,
+    SYS_EXITING,
+    SYS_WINDOW_TITLE,
+    UI_PRESS_ENTER,
+
+    // Death/Trap Texts
+    DEATH_DELICIOUS,
+    DEATH_NO_POISON,
+    DEATH_STABBED,
+    DEATH_SHOULD_NOT_EAT,
+    DEATH_ENDURE,
+    DEATH_BODY_BURNING,
+    DEATH_TAMAYA,
+    DEATH_OWATA,
+    DEATH_LEGS,
+    DEATH_LAVA_800,
+    DEATH_MERGE_LAVA,
+    DEATH_NO,
+    DEATH_SHAKIN,
+
+    // Enemy Taunts
+    TAUNT_YAHOO,
+    TAUNT_I_WON,
+    TAUNT_DEATH_PLACE,
+    TAUNT_NEVER_MEET,
+    TAUNT_I_AM_STRONGEST,
+    TAUNT_COME_YESTERDAY,
+    TAUNT_NO_RETREAT,
+    TAUNT_HAHAHA,
+    TAUNT_KNOW_YOUR_PLACE,
+    TAUNT_CARELESS_DEATH,
+    TAUNT_HAPPY_GUY,
+    TAUNT_SHIT,
+    TAUNT_USELESS,
+    TAUNT_I_WONT_LOSE,
+    TAUNT_NO_MERCY,
+    TAUNT_DIE_NOW,
+    TAUNT_MISSION_COMPLETE,
+    TAUNT_IRON_WALL,
+    TAUNT_NO_WEAPON,
+    TAUNT_PARRY,
+    TAUNT_REAP_SOWN,
+    TAUNT_ZZZ,
+    TAUNT_KUMA,
+    TAUNT_BORROW_BLOCK,
+    TAUNT_HADOUKEN,
+    TAUNT_THINK_BETRAYED,
+    TAUNT_POLE_ATTACK,
+    TAUNT_OWATA_ZONE,
+
+    // Stage Names
+    STAGE_1_PLAY,
+    STAGE_2_PLAY,
+    STAGE_3_PLAY,
+    STAGE_4_PLAY,
+
+    // Hint Blocks
+    HINT_STAGE1_1,
+    HINT_STAGE1_2,
+    HINT_STAGE1_3,
+    HINT_STAGE1_4,
+    HINT_STAGE2_1,
+    HINT_STAGE2_2,
+    HINT_STAGE3_1,
+    HINT_STAGE3_2,
+    HINT_STAGE4_1,
+    HINT_STAGE4_2,
+    HINT_STAGE4_3,
+
+    // Credits
+    CREDIT_TITLE,
+    CREDIT_SENPAI_XZ,
+    CREDIT_FRIEND_WILLOWLET,
+    CREDIT_FRIEND_ANN,
+    CREDIT_SPECIAL_THANKS,
+    CREDIT_T_SENPAI,
+    CREDIT_S_SENPAI,
+    CREDIT_MOVIE_TECH,
+    CREDIT_K_SENPAI,
+    CREDIT_MOVIE_EDIT,
+    CREDIT_WILLOWLET,
+    CREDIT_PROG_ART,
+    CREDIT_CHII
+};
+
+class TextManager {
+public:
+    static const std::string& Get(TextId id);
+private:
+    static const std::unordered_map<TextId, std::string> m_Texts;
+};
+
+#endif
